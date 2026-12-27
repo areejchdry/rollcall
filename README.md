@@ -13,7 +13,7 @@ A prototype attendance management system for CSC-301 Human Computer Interaction,
 
 ## How to run
 
-Open `rollcall.html` in Chrome or Edge. There is nothing to install.
+Open `Rollcall.html` in Chrome or Edge. There is nothing to install.
 
 ## Sending test results
 
