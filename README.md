@@ -2,7 +2,7 @@
 
 A prototype attendance management system for CSC-301 Human Computer Interaction, UET Lahore (New Campus).
 
-**Live demo:** https://areejchdry.github.io/rollcall/
+**Live demo:** https://areejchdry.github.io/rollcall/Rollcall.html
 
 ## What it does
 
